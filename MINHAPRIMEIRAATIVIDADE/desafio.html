@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <style>
+        /* O design vai entrar aqui dentro */
+
+        /* Configuração geral do fundo e das letras */
+        body {
+            background-color: #0d0e12; /* Um preto azulado bem moderno */
+            color: #f3f4f6; /* Branco fosco para não agredir os olhos */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, Sans-serif; /* Fonte limpa */
+            text-align: center;
+            padding-top: 40px 20px;
+            margin: 0;
+        }
+
+        /* O título principal */
+        h1 {
+            color: #00ff87; /* Verde neon focado em performance */
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+
+        }
+
+        /* O subtítulo científico */
+        h2 {
+            color: #9ca3af; /* Cinza claro para dar constraste com o H1 */
+            font-size: 1.2rem;
+            font-weight: 400;
+            max-width: 600px;
+            margin: 0 auto 30px auto; /* Centraliza o bloco de texto */
+            line-height: 1.5;
+        }
+
+        /* O parágrafo de vendas */
+        p {
+            font-size: 1.1rem;
+            max-width: 650px;
+            margin: 0 auto 40px auto;
+            color: #e5e7eb;
+        }
+
+        .container-flex {
+            display: flex; /* Ativa a mágica de colocar lado a lado */
+            flex-wrap: wrap; /* A mágica da responsividade */
+            justify-content: center; /* Centraliza o bloco na tela */
+            gap: 20px; /* Dá um espaço entre os quadradinhos */
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background-color: #1f2937;
+            padding: 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            border-bottom: 3px solid #00ff87;
+            width: 150px;
+        }
+
+        /* O botão de chamada para ação */
+        button {
+            background-color: ##00ff87;
+            color: #0d0e12;
+            border: none;
+            padding: 16px 32px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 50px; /* Deixa o botão totalmente arredondado */
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0, 255, 135, 0.3); /* Efeito de brilho neon leve */
+            transition: 0.3s ease;
+        }
+
+        /* Animação do botão quando passa o mouse */
+        button:hover {
+            background-color: #ffffff; /* Muda para branco */
+            box-shadow: 0 6px 20px rgba(255, 255, 255, 0.4);
+            transform: translateY(-3px); /* Dá um leve pulinho para cima */
+        }
+    </style>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Consultoria Fitness - Felipe Matos</title>
+    </head>
+    <body>
+
+        <h1>Consultoria Fitness - Felipe Matos</h1>
+        <h2>Aprimore sua performance física com os métodos de treino mais atualizados da musculação, segundo a ciência!</h2>
+        <p>Nossa consultoria oferece estratégias comprovadas para maximizar seus resultados e alcançar seus objetivos de forma eficiente e segura. E o melhor de tudo? Você pode fazer isso 100% aí da sua residência.</p>
+
+        <div class="container-flex">
+            <div class="card">🔥 Treino Pesado</div>
+            <div class="card">🍎 Dieta Alinhada</div>
+            <div class="card">🧠 Mente Blindada</div>
+        </div>
+
+        <button>Quero Começar Agora.</button>
+    </body>
+</html>
